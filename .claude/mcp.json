@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "-y", "@modelcontextprotocol/server-sqlite",
+        "./data/kanngy.db"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y", "@modelcontextprotocol/server-filesystem",
+        "."
+      ]
+    }
+  }
+}

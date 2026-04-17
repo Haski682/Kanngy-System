@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+.netlify/
+.env
+.env.*
+*.local
+*.log
+.DS_Store
+_test_*.mjs
+_test_*.pdf

@@ -1,0 +1,20 @@
+# KANNGY v10.4 — config Netlify
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# pdfkit carga archivos .afm (metricas de fuente) con fs; no tree-shake
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["pdfkit", "fontkit"]
+
+# SPA fallback para rutas del frontend (no /api/*)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
